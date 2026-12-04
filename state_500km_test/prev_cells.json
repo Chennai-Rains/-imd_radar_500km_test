@@ -1,5 +1,27 @@
 {
-  "maxz": [],
+  "maxz": [
+    {
+      "id": 1,
+      "product": "maxz",
+      "centroid_latlon": [
+        13.486508842772867,
+        80.33726122128424
+      ],
+      "max_dbz": 35.6,
+      "pixel_count": 16,
+      "px": 1041.625,
+      "py": 264.5625,
+      "range_km": 61.7,
+      "beam_height_km": 0.0,
+      "elevated": false,
+      "velocity_kmh": [
+        9.4,
+        243.0
+      ],
+      "trend": "unknown",
+      "confirmed_at_surface": false
+    }
+  ],
   "kkl_maxz": [],
   "kkl_ppz": [],
   "cni_maxz": [
@@ -224,53 +246,41 @@
       "id": 1,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        17.300747413201655,
-        82.9869660522298
+        16.61950634438753,
+        82.27427259059449
       ],
-      "max_dbz": 38.4,
+      "max_dbz": 56.0,
       "pixel_count": 69,
-      "px": 578.5652173913044,
-      "py": 162.15942028985506,
-      "range_km": 232.0,
+      "px": 479.768115942029,
+      "py": 260.4927536231884,
+      "range_km": 129.7,
       "beam_height_km": 0.0,
       "elevated": false,
-      "velocity_kmh": null,
-      "trend": "unknown",
+      "velocity_kmh": [
+        0.0,
+        7.0
+      ],
+      "trend": "steady",
       "confirmed_at_surface": false
     },
     {
       "id": 2,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        16.620610788272124,
-        82.27385440461144
+        16.183395878587206,
+        81.14504199348644
       ],
-      "max_dbz": 54.9,
-      "pixel_count": 69,
-      "px": 479.71014492753625,
-      "py": 260.3333333333333,
-      "range_km": 129.7,
-      "beam_height_km": 0.0,
-      "elevated": false,
-      "velocity_kmh": null,
-      "trend": "steady",
-      "confirmed_at_surface": false
-    },
-    {
-      "id": 3,
-      "product": "mpt_maxz",
-      "centroid_latlon": [
-        16.18442632726272,
-        81.14615132844614
-      ],
-      "max_dbz": 39.7,
-      "pixel_count": 68,
-      "px": 323.38235294117646,
-      "py": 323.29411764705884,
+      "max_dbz": 39.9,
+      "pixel_count": 70,
+      "px": 323.22857142857146,
+      "py": 323.4428571428571,
       "range_km": 0.2,
       "beam_height_km": 0.0,
       "elevated": false,
-      "velocity_kmh": null,
+      "velocity_kmh": [
+        0.1,
+        251.0
+      ],
       "trend": "steady",
       "confirmed_at_surface": false
     }
