@@ -172,10 +172,7 @@
       "range_km": 131.2,
       "beam_height_km": 1.52,
       "elevated": true,
-      "velocity_kmh": [
-        0.0,
-        180.0
-      ],
+      "velocity_kmh": null,
       "trend": "steady",
       "confirmed_at_surface": false
     }
@@ -185,40 +182,61 @@
       "id": 1,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        16.620067425505372,
-        82.27403582353055
+        17.312408619411695,
+        82.98643834134641
       ],
-      "max_dbz": 59.3,
-      "pixel_count": 68,
-      "px": 479.7352941176471,
-      "py": 260.4117647058824,
-      "range_km": 129.7,
+      "max_dbz": 36.3,
+      "pixel_count": 63,
+      "px": 578.4920634920635,
+      "py": 160.47619047619048,
+      "range_km": 232.7,
       "beam_height_km": 0.0,
       "elevated": false,
       "velocity_kmh": [
-        0.3,
-        327.0
+        8.1,
+        181.0
       ],
-      "trend": "intensifying",
+      "trend": "unknown",
       "confirmed_at_surface": false
     },
     {
       "id": 2,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        16.183734774650492,
-        81.14525122225265
+        16.620271186542904,
+        82.27339931986516
       ],
-      "max_dbz": 39.8,
-      "pixel_count": 66,
-      "px": 323.25757575757575,
-      "py": 323.3939393939394,
-      "range_km": 0.2,
+      "max_dbz": 52.1,
+      "pixel_count": 68,
+      "px": 479.6470588235294,
+      "py": 260.38235294117646,
+      "range_km": 129.6,
       "beam_height_km": 0.0,
       "elevated": false,
       "velocity_kmh": [
-        0.8,
-        227.0
+        0.5,
+        201.0
+      ],
+      "trend": "weakening",
+      "confirmed_at_surface": false
+    },
+    {
+      "id": 3,
+      "product": "mpt_maxz",
+      "centroid_latlon": [
+        16.183672107302904,
+        81.14586949348983
+      ],
+      "max_dbz": 38.8,
+      "pixel_count": 67,
+      "px": 323.34328358208955,
+      "py": 323.4029850746269,
+      "range_km": 0.1,
+      "beam_height_km": 0.0,
+      "elevated": false,
+      "velocity_kmh": [
+        0.4,
+        90.0
       ],
       "trend": "steady",
       "confirmed_at_surface": false
