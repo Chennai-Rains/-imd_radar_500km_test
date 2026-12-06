@@ -47,7 +47,29 @@
     }
   ],
   "cni_ppi": [],
-  "mlr_maxz": [],
+  "mlr_maxz": [
+    {
+      "id": 1,
+      "product": "mlr_maxz",
+      "centroid_latlon": [
+        12.232192122838773,
+        75.54114499693883
+      ],
+      "max_dbz": 55.0,
+      "pixel_count": 9,
+      "px": 568.0,
+      "py": 571.0,
+      "range_km": 106.6,
+      "beam_height_km": 0.0,
+      "elevated": false,
+      "velocity_kmh": [
+        0.0,
+        178.0
+      ],
+      "trend": "unknown",
+      "confirmed_at_surface": false
+    }
+  ],
   "tvm_ppi": [],
   "vsk_maxz": [
     {
@@ -149,16 +171,19 @@
       "product": "mpt_maxz",
       "centroid_latlon": [
         16.62020917231409,
-        82.27385440461144
+        82.27437713709027
       ],
-      "max_dbz": 57.7,
+      "max_dbz": 57.0,
       "pixel_count": 69,
-      "px": 479.71014492753625,
+      "px": 479.7826086956522,
       "py": 260.39130434782606,
       "range_km": 129.7,
       "beam_height_km": 0.0,
       "elevated": false,
-      "velocity_kmh": null,
+      "velocity_kmh": [
+        0.4,
+        29.0
+      ],
       "trend": "steady",
       "confirmed_at_surface": false
     },
@@ -166,17 +191,20 @@
       "id": 2,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        16.184154645879346,
-        81.14546981947107
+        16.18401880518766,
+        81.1460452445019
       ],
-      "max_dbz": 39.6,
-      "pixel_count": 66,
-      "px": 323.2878787878788,
-      "py": 323.3333333333333,
+      "max_dbz": 39.9,
+      "pixel_count": 68,
+      "px": 323.36764705882354,
+      "py": 323.3529411764706,
       "range_km": 0.2,
       "beam_height_km": 0.0,
       "elevated": false,
-      "velocity_kmh": null,
+      "velocity_kmh": [
+        0.2,
+        134.0
+      ],
       "trend": "steady",
       "confirmed_at_surface": false
     }
