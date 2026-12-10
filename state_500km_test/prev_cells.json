@@ -47,7 +47,29 @@
     }
   ],
   "cni_ppi": [],
-  "mlr_maxz": [],
+  "mlr_maxz": [
+    {
+      "id": 1,
+      "product": "mlr_maxz",
+      "centroid_latlon": [
+        12.232192122838773,
+        75.54114499693883
+      ],
+      "max_dbz": 57.6,
+      "pixel_count": 9,
+      "px": 568.0,
+      "py": 571.0,
+      "range_km": 106.6,
+      "beam_height_km": 0.0,
+      "elevated": false,
+      "velocity_kmh": [
+        0.0,
+        267.0
+      ],
+      "trend": "unknown",
+      "confirmed_at_surface": false
+    }
+  ],
   "tvm_ppi": [],
   "vsk_maxz": [
     {
@@ -166,61 +188,40 @@
       "id": 1,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        17.30243731133493,
-        82.98664799528494
+        16.619700081663062,
+        82.27391330404566
       ],
-      "max_dbz": 39.2,
+      "max_dbz": 54.5,
       "pixel_count": 71,
-      "px": 578.5211267605633,
-      "py": 161.91549295774647,
-      "range_km": 232.1,
+      "px": 479.71830985915494,
+      "py": 260.46478873239437,
+      "range_km": 129.6,
       "beam_height_km": 0.0,
       "elevated": false,
       "velocity_kmh": [
-        8.2,
-        359.0
+        0.1,
+        54.0
       ],
-      "trend": "steady",
+      "trend": "weakening",
       "confirmed_at_surface": false
     },
     {
       "id": 2,
       "product": "mpt_maxz",
       "centroid_latlon": [
-        16.620675838744198,
-        82.27391330404566
+        16.184292514044042,
+        81.14565415891646
       ],
-      "max_dbz": 59.8,
-      "pixel_count": 71,
-      "px": 479.71830985915494,
-      "py": 260.32394366197184,
-      "range_km": 129.7,
+      "max_dbz": 38.6,
+      "pixel_count": 67,
+      "px": 323.3134328358209,
+      "py": 323.3134328358209,
+      "range_km": 0.2,
       "beam_height_km": 0.0,
       "elevated": false,
       "velocity_kmh": [
-        0.1,
-        288.0
-      ],
-      "trend": "steady",
-      "confirmed_at_surface": false
-    },
-    {
-      "id": 3,
-      "product": "mpt_maxz",
-      "centroid_latlon": [
-        16.183916924668893,
-        81.14678783211154
-      ],
-      "max_dbz": 39.2,
-      "pixel_count": 68,
-      "px": 323.47058823529414,
-      "py": 323.36764705882354,
-      "range_km": 0.1,
-      "beam_height_km": 0.0,
-      "elevated": false,
-      "velocity_kmh": [
-        0.3,
-        37.0
+        0.8,
+        322.0
       ],
       "trend": "steady",
       "confirmed_at_surface": false
